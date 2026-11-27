@@ -1,0 +1,17 @@
+{
+  "name": "sunbird-plugins",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "typecheck": "bun check",
+    "bundle": "bun scripts/bundle-plugins.ts",
+    "bundle:dev": "bun scripts/bundle-plugins.ts --out dist/dev"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  }
+}
